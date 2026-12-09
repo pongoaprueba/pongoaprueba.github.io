@@ -28,6 +28,26 @@
  ],
  "productos": [
   {
+   "id": "elgato-prompter",
+   "nombre": "Elgato Prompter",
+   "asin": "B0CH3P9K1X",
+   "categoria": "Imagen y sonido",
+   "fecha": "2026-12-09",
+   "foto": "img/elgato-prompter.jpg",
+   "tipo": "Teleprompter con pantalla propia, para cámara o móvil",
+   "veredicto": "Primeras impresiones tras unos 5 usos: funciona bastante bien",
+   "pros": [
+    "Las letras se ven bien y son de buen tamaño",
+    "Instalación rápida, con un programa gratis y sin suscripción",
+    "Los guiones se cargan en un apartado tipo bloc de notas",
+    "Se fija a cualquier trípode con rosca",
+    "Sirve con cámara profesional o con el móvil"
+   ],
+   "contras": [],
+   "origen": "Lo compramos nosotros",
+   "video": ""
+  },
+  {
    "id": "shein-haul-bebe",
    "ficha": "haul",
    "tienda": "SHEIN",
